@@ -1,0 +1,105 @@
+{
+  "store_name": "Jeeva Tote Bags",
+  "whatsapp_number": "919999999999",
+  "total_products": 14,
+  "products": [
+    {
+      "name": "Abstract Design Tote Bag 1",
+      "category": "Abstract Design",
+      "image": "JP/Abstract Design/WhatsApp Image 2026-05-11 at 10.10.51 PM.jpeg",
+      "description": "Canvas tote bag from the Abstract Design collection.",
+      "tags": ["Abstract Design", "Tote Bag", "Canvas"]
+    },
+    {
+      "name": "Abstract Design Tote Bag 2",
+      "category": "Abstract Design",
+      "image": "JP/Abstract Design/WhatsApp Image 2026-05-11 at 10.10.52 PM (1).jpeg",
+      "description": "Canvas tote bag from the Abstract Design collection.",
+      "tags": ["Abstract Design", "Tote Bag", "Canvas"]
+    },
+    {
+      "name": "Abstract Design Tote Bag 3",
+      "category": "Abstract Design",
+      "image": "JP/Abstract Design/WhatsApp Image 2026-05-11 at 10.10.52 PM.jpeg",
+      "description": "Canvas tote bag from the Abstract Design collection.",
+      "tags": ["Abstract Design", "Tote Bag", "Canvas"]
+    },
+    {
+      "name": "Couple Art Tote Bag 4",
+      "category": "Couple Art",
+      "image": "JP/Couple Art/WhatsApp Image 2026-05-11 at 10.08.21 PM.jpeg",
+      "description": "Canvas tote bag from the Couple Art collection.",
+      "tags": ["Couple Art", "Tote Bag", "Canvas"]
+    },
+    {
+      "name": "Couple Art Tote Bag 5",
+      "category": "Couple Art",
+      "image": "JP/Couple Art/WhatsApp Image 2026-05-11 at 10.08.22 PM.jpeg",
+      "description": "Canvas tote bag from the Couple Art collection.",
+      "tags": ["Couple Art", "Tote Bag", "Canvas"]
+    },
+    {
+      "name": "Floral Collection Tote Bag 6",
+      "category": "Floral Collection",
+      "image": "JP/Floral Collection/WhatsApp Image 2026-05-11 at 10.05.47 PM.jpeg",
+      "description": "Canvas tote bag from the Floral Collection collection.",
+      "tags": ["Floral Collection", "Tote Bag", "Canvas"]
+    },
+    {
+      "name": "Floral Collection Tote Bag 7",
+      "category": "Floral Collection",
+      "image": "JP/Floral Collection/WhatsApp Image 2026-05-11 at 10.05.48 PM.jpeg",
+      "description": "Canvas tote bag from the Floral Collection collection.",
+      "tags": ["Floral Collection", "Tote Bag", "Canvas"]
+    },
+    {
+      "name": "Floral Collection Tote Bag 8",
+      "category": "Floral Collection",
+      "image": "JP/Floral Collection/WhatsApp Image 2026-05-11 at 10.05.51 PM.jpeg",
+      "description": "Canvas tote bag from the Floral Collection collection.",
+      "tags": ["Floral Collection", "Tote Bag", "Canvas"]
+    },
+    {
+      "name": "Floral Collection Tote Bag 9",
+      "category": "Floral Collection",
+      "image": "JP/Floral Collection/WhatsApp Image 2026-05-11 at 10.05.52 PM.jpeg",
+      "description": "Canvas tote bag from the Floral Collection collection.",
+      "tags": ["Floral Collection", "Tote Bag", "Canvas"]
+    },
+    {
+      "name": "Pet Illustrations Tote Bag 10",
+      "category": "Pet Illustrations",
+      "image": "JP/Pet Illustrations/WhatsApp Image 2026-05-11 at 10.05.00 PM.jpeg",
+      "description": "Canvas tote bag from the Pet Illustrations collection.",
+      "tags": ["Pet Illustrations", "Tote Bag", "Canvas"]
+    },
+    {
+      "name": "Pet Illustrations Tote Bag 11",
+      "category": "Pet Illustrations",
+      "image": "JP/Pet Illustrations/WhatsApp Image 2026-05-11 at 10.05.01 PM.jpeg",
+      "description": "Canvas tote bag from the Pet Illustrations collection.",
+      "tags": ["Pet Illustrations", "Tote Bag", "Canvas"]
+    },
+    {
+      "name": "Tooncore Collection Tote Bag 12",
+      "category": "Tooncore Collection",
+      "image": "JP/Tooncore Collection/WhatsApp Image 2026-05-11 at 10.05.22 PM.jpeg",
+      "description": "Canvas tote bag from the Tooncore Collection collection.",
+      "tags": ["Tooncore Collection", "Tote Bag", "Canvas"]
+    },
+    {
+      "name": "Tooncore Collection Tote Bag 13",
+      "category": "Tooncore Collection",
+      "image": "JP/Tooncore Collection/WhatsApp Image 2026-05-11 at 10.05.23 PM.jpeg",
+      "description": "Canvas tote bag from the Tooncore Collection collection.",
+      "tags": ["Tooncore Collection", "Tote Bag", "Canvas"]
+    },
+    {
+      "name": "Tooncore Collection Tote Bag 14",
+      "category": "Tooncore Collection",
+      "image": "JP/Tooncore Collection/WhatsApp Image 2026-05-11 at 10.05.24 PM.jpeg",
+      "description": "Canvas tote bag from the Tooncore Collection collection.",
+      "tags": ["Tooncore Collection", "Tote Bag", "Canvas"]
+    }
+  ]
+}
